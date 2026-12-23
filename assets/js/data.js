@@ -6,12 +6,12 @@ window.SITE = {
 
   /* ---------- who you are ---------- */
   name:      "M. Shahmeer",
-  role:      "Web Designer & Developer",
+  role:      "Web Developer & SEO Specialist",
   location:  "Faisalabad, Pakistan",
 
   /* Shown large on the hero. Keep it to one sentence. */
   tagline:   "I build websites that make businesses look like the real thing.",
-  intro:     "Fast, mobile-first websites and custom software for businesses in the UK, USA, Saudi Arabia and Pakistan — from local service companies to a full accounting platform.",
+  intro:     "Fast, mobile-first websites and custom software for businesses in the UK, USA, Australia, Saudi Arabia and Pakistan — from local service companies to a full accounting platform.",
 
   /* ---------- contact ---------- */
   phone:     "+92 321 4668439",
@@ -21,9 +21,9 @@ window.SITE = {
 
   /* ---------- the numbers on the hero ---------- */
   stats: [
-    { value: "14+", label: "Projects delivered" },
-    { value: "4",   label: "Countries served"   },
-    { value: "3+",  label: "Years building"     }
+    { value: "300+", label: "Website and SEO projects" },
+    { value: "5",   label: "Countries served"   },
+    { value: "4",  label: "Years building"     }
   ],
 
 
@@ -60,27 +60,23 @@ window.SITE = {
   /* The line across the bottom console. The two phrases in `lit` are
      picked out in cyan. */
   heroQuote: {
-    text: "I build digital experiences that solve problems and scale businesses.",
-    lit:  ["solve problems", "scale businesses"]
+    text: "I build digital experiences that drive business growth.",
+    lit:  ["drive business growth"]
   },
 
   statusLabel: "Current status",
-  statusValue: "Available for new projects",
+  statusValue: "Open to projects and remote roles",
   ctaKicker:   "Let’s build",
   ctaKickerEm: "Something amazing",
 
   /* SYSTEM OUTPUT — the readout panel, top right.
-     These are COUNTED FROM YOUR OWN projects list above, not invented:
-       14 = number of entries in projects[]
-       11 = entries whose work[] mentions a website / storefront build
-       12 = distinct clients (the three Life Care builds are one client)
-        3 = years, the only figure carried over from your old stats
-     Change any of them here. */
+     Figures from the CV: 200+ website builds, 100+ SEO projects,
+     freelance since 2022. Change any of them here. */
   systemOutput: [
-    { key: "projectsDelivered", value: 14, suffix: "+", label: "Projects delivered", viz: "line",  icon: "chart" },
-    { key: "websitesBuilt",     value: 11, suffix: "+", label: "Websites built",     viz: "bars",  icon: "globe" },
-    { key: "clients",           value: 12, suffix: "",  label: "Brands worked with", viz: "nodes", icon: "badge" },
-    { key: "yearsExperience",   value: 3,  suffix: "+", label: "Years experience",   viz: "ring",  icon: "clock" }
+    { key: "websitesBuilt",   value: 200, suffix: "+", label: "Websites built",     viz: "bars",  icon: "globe" },
+    { key: "seoProjects",     value: 100, suffix: "+", label: "SEO projects",       viz: "line",  icon: "chart" },
+    { key: "countries",       value: 5,   suffix: "",  label: "Countries served",   viz: "nodes", icon: "badge" },
+    { key: "yearsExperience", value: 4,   suffix: "",  label: "Years experience",   viz: "ring",  icon: "clock" }
   ],
 
   /* CORE EXPERIENCE — the module list, bottom right.
@@ -90,34 +86,34 @@ window.SITE = {
      here. Add any that are genuinely yours — a client may ask. */
   coreExperience: [
     "Web Development",
-    "Business Sites",
+    "AI Automation",
     "E-commerce",
     "Custom Systems",
     "Technical SEO",
-    "Analytics",
+    "Local SEO",
     "WordPress",
     "Performance"
   ],
 
   /* The bottom console. The role is split across two lines: the first
      is the headline discipline, the second the supporting list. */
-  systemLine:    "DIGITAL STRATEGIST • DEVELOPER • SEO SPECIALIST",
-  rolePrimary:   "Digital strategist",
-  roleSecondary: "Developer • SEO specialist • Problem solver",
+  systemLine:    "WEB DEVELOPER • SEO SPECIALIST • AI AUTOMATION",
+  rolePrimary:   "Web developer",
+  roleSecondary: "SEO specialist • AI automation developer",
   monogram:      "M",
 
   /* ---------- what you sell ---------- */
   services: [
     { icon: "layout",  title: "Business Websites",
-      text: "Multi-page sites that load fast, rank well and turn visitors into phone calls. Built mobile-first, because that is where your customers actually are." },
+      text: "WordPress and Elementor Pro, my strongest tools, or hand-coded when speed matters most. Mobile-first sites that load fast, rank well and turn visitors into calls." },
     { icon: "cart",    title: "Online Stores",
-      text: "Shopify builds and custom storefronts — product pages, checkout, payments and inventory wired up and working from day one." },
+      text: "Shopify, WooCommerce, Wix and custom storefronts. Product pages, theme customisation, checkout and orders, set up and working from day one." },
     { icon: "cpu",     title: "Custom Systems",
-      text: "Queue systems, booking flows, payment and admin panels. The unglamorous software that quietly saves your staff hours every week." },
+      text: "Clinic queues, finance ledgers, dashboards and admin panels. The unglamorous software that quietly saves your staff hours every week." },
     { icon: "search",  title: "SEO & Performance",
-      text: "Technical SEO, schema markup, Core Web Vitals. Getting you found, then making sure the page is quick enough to keep them there." },
-    { icon: "brush",   title: "Design & Identity",
-      text: "Layout, type and colour that make a small business look established. Design in service of trust, not decoration." },
+      text: "Technical, on-page and local SEO, audits, Google Business Profile and Search Console. Getting you found, then keeping the page quick enough to hold people." },
+    { icon: "atom",   title: "AI & Automation",
+      text: "AI agents, integrations and workflow automation. Repetitive jobs such as sorting enquiries and preparing reports, handed to software so your team gets the time back." },
     { icon: "wrench",  title: "Care & Maintenance",
       text: "Hosting, backups, updates and edits. You send a WhatsApp, it gets fixed. No ticket portal, no waiting a week." }
   ],
@@ -127,6 +123,42 @@ window.SITE = {
      setting  img: "assets/img/yourfile.jpg"
      Leave img blank and a generated gradient card is used.       */
   projects: [
+    { title: "ASN Aesthetics",
+      tag:   "Healthcare · Local SEO",
+      year:  "2026",
+      text:  "Doctor-led skin, hair and laser clinic in Faisalabad. A page for every treatment, local SEO and a small online shop. It now shows up in Google for hundreds of different searches.",
+      work:  ["Website", "SEO", "Online Shop", "Schema"],
+      url:   "https://asnaesthetics.com/",
+      img:   "assets/img/work/asn-720.webp",
+      study: "work/asn-aesthetics/" },
+
+    { title: "Elite Pest & Termite",
+      tag:   "Pest Control · Australia",
+      year:  "2026",
+      text:  "Website and SEO for a Sydney pest control company. A page for every pest and every area, each ending in a quote form or a call. Its textile pest control page ranks #1 on Google and brings in leads.",
+      work:  ["Website", "Local SEO", "Schema", "Lead Generation"],
+      url:   "https://elitepestntermite.com.au/",
+      img:   "assets/img/work/elite_h-720.webp",
+      study: "work/elite-pest-termite/" },
+
+    { title: "LifeCare Physio",
+      tag:   "Healthcare · Website",
+      year:  "2026",
+      text:  "Physiotherapy clinic website with a page for each treatment, appointment links and structured data for local search. Built to bring in patients from Google, not just to exist.",
+      work:  ["Website", "SEO", "Booking", "Schema"],
+      url:   "https://lifecare-physio.com/",
+      img:   "assets/img/work/lifecare-720.webp",
+      study: "work/lifecare-physio/" },
+
+    { title: "Handy Gadgets",
+      tag:   "E-commerce · UK",
+      year:  "2026",
+      text:  "My own UK shop for practical car and home products, built from scratch without an e-commerce platform. Product pages, basket, order requests, tracking and the admin desk behind them.",
+      work:  ["Custom Shop", "Order Admin", "SEO"],
+      url:   "https://www.handygadgets.co.uk/",
+      img:   "assets/img/work/handy-720.webp",
+      study: "work/handy-gadgets/" },
+
     { title: "PaidDesk",
       tag:   "SaaS Product",
       year:  "2026",
@@ -134,15 +166,25 @@ window.SITE = {
       work:  ["Product Design", "Web App", "Stripe & SumUp", "AI Assistant", "Marketing Site"],
       url:   "https://paiddesk.co.uk/",
       img:   "assets/img/work/paiddesk-card.webp",
-      study: "case-studies.html#paiddesk" },
+      study: "work/paiddesk/" },
 
-    { title: "AcuraGold",
-      tag:   "Construction · Saudi Arabia",
+    { title: "MIRA",
+      tag:   "AI Models · Early Access",
       year:  "2026",
-      text:  "Brand site for a Madinah contractor delivering hotel renovations and MEP works for international operators across the Kingdom. Built to carry real weight — the audience is brand managers signing off work on properties that cannot close.",
-      work:  ["Website", "Brand Presentation", "Case Studies"],
-      url:   "https://acuragold.com/",
-      img:   "assets/img/work/acuragold-card.webp" },
+      text:  "A workspace for designing, training and testing your own AI models on your own computer. I was involved in its development and am a certified beta tester.",
+      work:  ["Machine Learning", "Local Training", "Python Export"],
+      url:   "https://buildmira.dev/",
+      img:   "assets/img/work/mira-720.webp",
+      study: "work/mira/" },
+
+    { title: "Firth",
+      tag:   "AI & SaaS",
+      year:  "2026",
+      text:  "Turns scattered information from a company’s tools into signals people can check and act on, with the evidence attached. My involvement is both entrepreneurial and technical.",
+      work:  ["AI Analysis", "GitHub & Slack", "Evidence Tracing"],
+      url:   "https://firthhq.com/",
+      img:   "assets/img/work/firth-720.webp",
+      study: "work/firth/" },
 
     { title: "Drape FX",
       tag:   "Events · UK",
@@ -151,7 +193,24 @@ window.SITE = {
       work:  ["Website", "Service Structure", "Quote Funnel", "SEO"],
       url:   "https://drapefx.co.uk/",
       img:   "assets/img/work/drapefx-card.webp",
-      study: "case-studies.html#drape-fx" },
+      study: "work/drape-fx/" },
+
+    { title: "LifeCare Clinic Software",
+      tag:   "Custom Software",
+      year:  "2026",
+      text:  "The software behind the clinic’s front desk. One live queue shared by every device, payments that cannot be taken twice, 80mm thermal slips and a daily report. Runs on the clinic Wi-Fi without internet.",
+      work:  ["React", "Node.js", "Live Queue", "Payments"],
+      url:   "",
+      img:   "assets/img/work/queue-card.webp",
+      study: "work/lifecare-physio/" },
+
+    { title: "AcuraGold",
+      tag:   "Construction · Saudi Arabia",
+      year:  "2026",
+      text:  "Brand site for a Madinah contractor delivering hotel renovations and MEP works for international operators across the Kingdom. Built to carry real weight — the audience is brand managers signing off work on properties that cannot close.",
+      work:  ["Website", "Brand Presentation", "Case Studies"],
+      url:   "https://acuragold.com/",
+      img:   "assets/img/work/acuragold-card.webp" },
 
     { title: "BH Garage Door USA",
       tag:   "Service Business · USA",
@@ -167,80 +226,7 @@ window.SITE = {
       text:  "Daily milk delivery in Faisalabad — cow and buffalo milk, dahi, desi ghee and butter. Bilingual English and Urdu, built for customers ordering on a phone over a patchy connection, with calling and ordering never more than one tap away.",
       work:  ["Website", "Urdu / English", "Mobile-first", "Ordering"],
       url:   "https://abdullahdairyfarm.com/",
-      img:   "assets/img/work/dairy-card.webp" },
-
-    { title: "Life Care Physio & Rehabilitation",
-      tag:   "Healthcare",
-      year:  "2026",
-      text:  "A full clinic presence: 16-page website, service pages for every treatment, appointment booking and schema markup for local search. Built to bring in patients from Google, not just to exist.",
-      work:  ["Website", "SEO", "Schema/JSON-LD", "Booking"],
-      url:   "",
-      img:   "" },
-
-    { title: "Life Care Queue System",
-      tag:   "Custom Software",
-      year:  "2026",
-      text:  "A token and queue manager for a busy clinic front desk. Calls patients in order, prints 80mm thermal slips and keeps the waiting room calm without anyone shouting names.",
-      work:  ["Desktop App", "Thermal Printing", "Offline-first"],
-      url:   "",
-      img:   "assets/img/work/queue-card.webp",
-      study: "case-studies.html#clinic-queue" },
-
-    { title: "Life Care Payment System",
-      tag:   "Custom Software",
-      year:  "2026",
-      text:  "Billing and payment tracking built around how the clinic actually works — sessions, packages and part-payments, with receipts that reconcile at the end of the day.",
-      work:  ["Payments", "Reporting", "Receipts"],
-      url:   "",
-      img:   "" },
-
-    { title: "Shaevon",
-      tag:   "E-commerce",
-      year:  "2026",
-      text:  "Shopify storefront build — product presentation, collection structure and a checkout path stripped of everything that gives a shopper a reason to leave.",
-      work:  ["Shopify", "Theme Build", "Product UX"],
-      url:   "",
-      img:   "" },
-
-    { title: "Usafi Cleaning Services",
-      tag:   "Service Business",
-      year:  "2026",
-      text:  "Lead-generation site for a cleaning company. One job: make quoting effortless. Clear services, honest pricing cues and a quote form that people finish.",
-      work:  ["Website", "Lead Capture", "Local SEO"],
-      url:   "",
-      img:   "" },
-
-    { title: "Global Vintage House",
-      tag:   "E-commerce",
-      year:  "2026",
-      text:  "Retail storefront with a catalogue that stays readable as it grows, and a browsing experience that survives a slow mobile connection.",
-      work:  ["Storefront", "Catalogue", "Performance"],
-      url:   "",
-      img:   "" },
-
-    { title: "Shahmeer Unstitched",
-      tag:   "E-commerce",
-      year:  "2025",
-      text:  "Fabric and unstitched clothing store. Heavy on imagery, so the whole build was an exercise in shipping big photography without a slow page.",
-      work:  ["Storefront", "Image Pipeline", "Mobile-first"],
-      url:   "",
-      img:   "" },
-
-    { title: "Triangle",
-      tag:   "Business Site",
-      year:  "2025",
-      text:  "Corporate site with a clear structure and a tight visual system — built so the client can add pages later without the design falling apart.",
-      work:  ["Website", "Design System"],
-      url:   "",
-      img:   "" },
-
-    { title: "Essential Vibration",
-      tag:   "Business Site",
-      year:  "2025",
-      text:  "Product-led marketing site focused on one thing: explaining what the product does before the visitor loses interest.",
-      work:  ["Website", "Copy Layout"],
-      url:   "",
-      img:   "" }
+      img:   "assets/img/work/dairy-card.webp" }
   ],
 
   /* ---------- how you work ---------- */

@@ -459,7 +459,7 @@
       li.appendChild(vizFor(o.viz));
       host.appendChild(li);
     });
-    ["#system-output", "#experience"].forEach(function (sel) {
+    ["#system-output", "#core-expertise"].forEach(function (sel) {
       var n = $(sel); if (n) brackets(n);
     });
   }
@@ -921,7 +921,7 @@
       if (p.study) {
         var cs = el("a", "proj-link proj-study", "Read case study");
         cs.href = p.study;
-        cs.setAttribute("aria-label", "Read the " + p.title + " case study");
+        cs.setAttribute("aria-label", "Read case study: " + p.title);
         foot.appendChild(cs);
       }
       body.appendChild(foot);
