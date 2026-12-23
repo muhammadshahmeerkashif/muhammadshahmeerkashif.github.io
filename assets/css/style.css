@@ -649,7 +649,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* will-change is deliberately narrow. Promoting many elements to
    their own layer costs memory and can be slower than not promoting
    at all, so only the four rings and the sweep get it. */
-.fl{will-change:auto}
+.fl{}
 
 /* lite: rings keep turning, but slower, and the costly extras stop */
 [data-fx="lite"] .p-sweep{display:none}
@@ -832,20 +832,20 @@ button,input,select,textarea{font:inherit;color:inherit}
 .pl{position:absolute;inset:0;width:100%;height:100%}
 
 /* L1 · machine */
-.pl-outer{overflow:visible;animation:spin 120s linear infinite;will-change:transform}
+.pl-outer{overflow:visible;}
 .pt-body{fill:none;stroke:#0d2138}
 .pt-gap {fill:none;stroke:#16324f}
 .pt-lamp{fill:none;stroke:var(--b2);opacity:.95}
 .pt-rim {fill:none;stroke:var(--line)}
 /* the machine adjusting itself: a slow, tiny settle, not a spin */
-.plates{transform-origin:50% 50%;animation:settle 14s ease-in-out infinite}
+.plates{transform-origin:50% 50%;}
 @keyframes settle{
   0%,44%,100%{transform:rotate(0deg)}
   48%,92%    {transform:rotate(1.6deg)}
 }
 
 /* L2 · technology */
-.pl-tech{animation:spin 74s linear infinite reverse;will-change:transform}
+.pl-tech{}
 .tk-tick{fill:none;stroke:rgba(0,200,255,.4)}
 .tk-scan{fill:none;stroke:var(--hi);opacity:.55}
 .tk-node{fill:var(--b2)}
@@ -860,7 +860,7 @@ button,input,select,textarea{font:inherit;color:inherit}
       rgba(7,20,38,.90) 58%,
       var(--n0) 80%);
   box-shadow:0 0 40px rgba(0,200,255,.16) inset,0 0 30px rgba(0,140,255,.18);
-  animation:portalpulse 6.5s ease-in-out infinite;
+  
 }
 @keyframes portalpulse{
   0%,100%{transform:scale(1);opacity:1}
@@ -874,7 +874,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .en-swirl::before{
   content:"";position:absolute;inset:-55%;
   background:conic-gradient(from 0deg,transparent 0 56%,rgba(77,220,255,.5) 74%,transparent 90%);
-  animation:spin 13s linear infinite;will-change:transform;
+  
 }
 /* electric arcs: dash sweeps, staggered so they read as random */
 .en-arcs{overflow:visible;pointer-events:none}
@@ -882,9 +882,9 @@ button,input,select,textarea{font:inherit;color:inherit}
   fill:none;stroke:var(--hi);stroke-width:1.6;stroke-linecap:round;
   stroke-dasharray:16 300;opacity:0;
 }
-.a1{animation:arcrun 7s ease-in-out .6s infinite}
-.a2{animation:arcrun 7s ease-in-out 3.1s infinite}
-.a3{animation:arcrun 7s ease-in-out 5.2s infinite}
+.a1{}
+.a2{}
+.a3{}
 @keyframes arcrun{
   0%,100%{opacity:0;stroke-dashoffset:0}
   4%     {opacity:.85}
@@ -930,8 +930,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .bits{position:absolute;inset:0;border-radius:50%;overflow:hidden;pointer-events:none;z-index:6}
 .bit{
   position:absolute;font-family:"Share Tech Mono",monospace;font-size:10px;
-  color:var(--hi);opacity:0;will-change:transform,opacity;
-  animation:bitfall var(--bd,9s) linear var(--bdl,0s) infinite;
+  color:var(--hi);opacity:0;
+  
 }
 @keyframes bitfall{
   0%  {transform:translate3d(0,0,0) scale(1);opacity:0}
@@ -1020,7 +1020,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .cb-scan{
   position:absolute;left:0;right:0;top:0;height:26px;pointer-events:none;
   background:linear-gradient(180deg,rgba(0,200,255,.10),transparent);
-  animation:cbscan 5.5s linear infinite;
+  
 }
 @keyframes cbscan{0%{transform:translateY(-26px)}100%{transform:translateY(120px)}}
 .cb-mid{min-width:0}
@@ -1028,7 +1028,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   display:block;font-family:"Orbitron",sans-serif;
   font-size:clamp(15px,1.9vw,21px);font-weight:800;letter-spacing:.2em;
   color:#eaf7ff;text-transform:uppercase;line-height:1.1;
-  animation:flicker 9s steps(1) infinite;
+  
 }
 @keyframes flicker{
   0%,96%,100%{opacity:1}
@@ -1212,13 +1212,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 .ring-mods{
   position:absolute;inset:0;z-index:5;pointer-events:none;
-  animation:spin 95s linear infinite;will-change:transform;
+  
 }
 .rm{
   position:absolute;left:50%;top:50%;
   transform:rotate(var(--a)) translate(var(--orbit-r)) rotate(calc(var(--a) * -1));
 }
-.rm-spin{display:block;animation:spin 95s linear infinite reverse;will-change:transform}
+.rm-spin{display:block;}
 
 .rm-chip{
   position:relative;display:grid;place-items:center;
@@ -1330,13 +1330,13 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 .ring-mods{
   position:absolute;inset:0;z-index:5;pointer-events:none;
-  animation:spin 95s linear infinite;will-change:transform;
+  
 }
 .rm{
   position:absolute;left:50%;top:50%;
   transform:rotate(var(--a)) translate(var(--orbit-r)) rotate(calc(var(--a) * -1));
 }
-.rm-spin{display:block;animation:spin 95s linear infinite reverse;will-change:transform}
+.rm-spin{display:block;}
 
 .rm-chip{
   position:relative;display:grid;place-items:center;
@@ -1878,7 +1878,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* ambient: the pad keeps breathing once built */
 [data-fx="full"] .proc-steps.built .pad-core{
-  animation:padbreath 4.4s ease-in-out infinite;
+  
   animation-delay:calc(var(--i) * .6s + 1.6s);
 }
 @keyframes padbreath{0%,100%{opacity:.68}50%{opacity:1}}
@@ -1914,12 +1914,12 @@ button,input,select,textarea{font:inherit;color:inherit}
 .rail-flow{
   fill:none;stroke:#eafcff;stroke-width:3.4;stroke-linecap:round;
   stroke-dasharray:26 1600;opacity:.95;
-  animation:railflow 6s linear infinite;
+  
 }
 .rail-flow-2{
   fill:none;stroke:#a9e8ff;stroke-width:2;stroke-linecap:round;
   stroke-dasharray:12 1600;opacity:.7;
-  animation:railflow 9.5s linear infinite;
+  
 }
 @keyframes railflow{from{stroke-dashoffset:0}to{stroke-dashoffset:-1626}}
 
@@ -2123,7 +2123,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .ab-facts b{font-size:.84rem;font-weight:600;color:#dff1ff;text-align:right}
 .ab-live{display:inline-flex;align-items:center;gap:7px;color:#3ddc84}
 .ab-live i{width:6px;height:6px;border-radius:50%;background:#3ddc84;
-           animation:pulse 2.2s ease-in-out infinite}
+           }
 .ab-cta{
   display:block;text-align:center;
   font-family:"Orbitron",sans-serif;font-size:10px;font-weight:700;
@@ -2230,7 +2230,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* the beam pulses gently once the station is up */
 [data-fx="full"] .proc-steps.built .pd-beam{
-  animation:beamPulse 3.4s ease-in-out infinite;
+  
   animation-delay:calc(var(--i) * .6s + 1.6s);
 }
 @keyframes beamPulse{0%,100%{opacity:.5}50%{opacity:1}}
@@ -2485,8 +2485,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 }
 
 /* radar sweep, one composited rotation, budget-gated */
-[data-fx="full"] .ct-radar .rd-sweep{animation:spin 4.5s linear infinite;transform-origin:50% 50%}
-[data-fx="lite"] .ct-radar .rd-sweep{animation:spin 12s linear infinite;transform-origin:50% 50%}
+[data-fx="full"] .ct-radar .rd-sweep{transform-origin:50% 50%}
+[data-fx="lite"] .ct-radar .rd-sweep{transform-origin:50% 50%}
 .rd-ring{fill:none;stroke:currentColor;stroke-width:1.4;opacity:.5}
 .rd-cross{stroke:currentColor;stroke-width:1;opacity:.32}
 .rd-sweep{fill:none;stroke:currentColor;stroke-width:2;opacity:.9;stroke-linecap:round}
@@ -2682,7 +2682,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 }
 .ft-sys{display:inline-flex;align-items:center;gap:8px;color:#3ddc84}
 .ft-sys i{width:6px;height:6px;border-radius:50%;background:#3ddc84;
-          box-shadow:0 0 7px #3ddc84;animation:pulse 2.4s ease-in-out infinite}
+          box-shadow:0 0 7px #3ddc84;}
 [data-fx="none"] .ft-sys i{animation:none}
 
 @media (min-width:820px){
@@ -2704,14 +2704,14 @@ body::before{display:none}            /* the red margin rule was a paper artefac
    ============================================================ */
 
 /* ---------- the portal breathes ---------- */
-.portal{animation:portalDrift 13s ease-in-out infinite}
+.portal{}
 @keyframes portalDrift{
   0%,100%{transform:translate3d(var(--px-por,0),var(--py-por,0),0) scale(1)}
   50%    {transform:translate3d(var(--px-por,0),calc(var(--py-por,0px) - 7px),0) scale(1.012)}
 }
 
 /* the plate ring hunts slightly, like a machine holding position */
-.pl-outer{animation:spin 120s linear infinite,plateHunt 9s ease-in-out infinite}
+.pl-outer{}
 @keyframes plateHunt{
   0%,100%{transform:rotate(0deg)}
   35%    {transform:rotate(.7deg)}
@@ -2719,7 +2719,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 }
 
 /* the tech ring scans: a bright arc sweeps round independently */
-.tk-scan{animation:scanSweep 6.5s cubic-bezier(.5,0,.5,1) infinite;transform-origin:50% 50%}
+.tk-scan{transform-origin:50% 50%}
 @keyframes scanSweep{
   0%  {stroke-dashoffset:0;opacity:0}
   10% {opacity:.85}
@@ -2727,33 +2727,33 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   100%{stroke-dashoffset:-905;opacity:0}
 }
 /* cardinal nodes blink in sequence */
-.tk-node{animation:nodeBlink 4s ease-in-out infinite}
+.tk-node{}
 .pl-tech .tk-node:nth-of-type(2){animation-delay:1s}
 .pl-tech .tk-node:nth-of-type(3){animation-delay:2s}
 .pl-tech .tk-node:nth-of-type(4){animation-delay:3s}
 @keyframes nodeBlink{0%,100%{opacity:.35}50%{opacity:1}}
 
 /* the energy well pulses against the portrait */
-.en-veil{animation:veilPulse 8s ease-in-out infinite}
+.en-veil{}
 @keyframes veilPulse{0%,100%{opacity:.75}50%{opacity:1}}
 
 /* the portrait rim glows in and out */
-.pic-rim{animation:rimGlow 7s ease-in-out infinite}
+.pic-rim{}
 @keyframes rimGlow{
   0%,100%{box-shadow:0 0 18px rgba(0,200,255,.30),0 0 0 5px rgba(0,140,255,.06)}
   50%    {box-shadow:0 0 30px rgba(0,200,255,.55),0 0 0 7px rgba(0,140,255,.12)}
 }
 /* the scanline sheet drifts down the portrait */
-.pic-scan{animation:picScan 5s linear infinite}
+.pic-scan{}
 @keyframes picScan{from{background-position-y:0}to{background-position-y:3px}}
 
 /* ---------- the ring modules ----------
    They no longer just orbit: each chip bobs along the radius and
    rocks a little, and a light runs round the ring lighting each in
    turn. Two extra transforms per chip, both composited. */
-.rm-spin{animation:spin 95s linear infinite reverse}
+.rm-spin{}
 .rm-chip{
-  animation:chipBob 5.5s ease-in-out infinite;
+  
   animation-delay:calc(var(--k,0) * .42s);
 }
 @keyframes chipBob{
@@ -2767,7 +2767,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   border:1px solid var(--brand,#00c8ff);
   clip-path:polygon(50% 0%,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);
   opacity:0;
-  animation:chipRelay 7s ease-in-out infinite;
+  
   animation-delay:calc(var(--k,0) * .55s);
 }
 @keyframes chipRelay{
@@ -2778,7 +2778,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .rm-chip:hover{animation-play-state:paused}
 
 /* ---------- the wires carry traffic ---------- */
-.w-core{animation:coreFlicker 5s ease-in-out infinite}
+.w-core{}
 @keyframes coreFlicker{0%,100%{opacity:.34}50%{opacity:.62}}
 /* a packet runs down a different cable every few seconds */
 .w-pulse{stroke-dasharray:20 3000}
@@ -2786,14 +2786,14 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 [data-fx="full"] [data-wire="2"] .w-pulse,
 [data-fx="full"] [data-wire="4"] .w-pulse,
 [data-fx="full"] [data-wire="6"] .w-pulse{
-  opacity:.75;animation:runwire 2.4s linear infinite;
+  opacity:.75;
 }
 [data-fx="full"] [data-wire="2"] .w-pulse{animation-delay:1.6s}
 [data-fx="full"] [data-wire="4"] .w-pulse{animation-delay:3.2s}
 [data-fx="full"] [data-wire="6"] .w-pulse{animation-delay:4.8s}
 
 /* ---------- the panels idle ---------- */
-.navmod{animation:panelIdle 11s ease-in-out infinite;
+.navmod{
         animation-delay:calc(var(--i,0) * .5s)}
 @keyframes panelIdle{
   0%,100%{transform:translateX(0)}
@@ -2802,19 +2802,19 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .navmod:hover,.navmod:focus-visible,.navmod.on{animation:none}
 
 /* the readout values tick faintly, as if refreshing */
-.out-v{animation:valueTick 9s steps(1) infinite}
+.out-v{}
 .out li:nth-child(2) .out-v{animation-delay:2.2s}
 .out li:nth-child(3) .out-v{animation-delay:4.4s}
 .out li:nth-child(4) .out-v{animation-delay:6.6s}
 @keyframes valueTick{0%,97%,100%{opacity:1}98%{opacity:.55}99%{opacity:1}}
 
 /* the little sparklines shimmer */
-.vz-stroke,.vz-arc{animation:vizPulse 6s ease-in-out infinite}
+.vz-stroke,.vz-arc{}
 @keyframes vizPulse{0%,100%{opacity:.7}50%{opacity:1}}
 
 /* ---------- budget ---------- */
 [data-fx="lite"] .portal{animation-duration:26s}
-[data-fx="lite"] .pl-outer{animation:spin 220s linear infinite}
+[data-fx="lite"] .pl-outer{}
 [data-fx="lite"] .rm-chip{animation-duration:11s}
 [data-fx="lite"] .rm-chip::before,
 [data-fx="lite"] .out-v,
@@ -2895,7 +2895,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   letter-spacing:.15em;text-transform:uppercase;color:#6d8ba5;
 }
 .statmod-k i{width:6px;height:6px;border-radius:50%;background:#3ddc84;flex:none;
-             box-shadow:0 0 8px #3ddc84;animation:pulse 2.2s ease-in-out infinite}
+             box-shadow:0 0 8px #3ddc84;}
 .statmod-v{display:block;margin-top:6px;font-size:.86rem;color:#3ddc84}
 [data-fx="none"] .statmod-k i{animation:none}
 
@@ -2962,8 +2962,8 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .ob-ring{fill:none;stroke:currentColor;stroke-width:1.2;opacity:.45}
 .ob-arc{fill:none;stroke:currentColor;stroke-width:2;opacity:.9;stroke-linecap:round}
 .ob-core{fill:#eafaff}
-[data-fx="full"] .ob-arc{animation:spin 5s linear infinite;transform-origin:50% 50%}
-[data-fx="lite"] .ob-arc{animation:spin 14s linear infinite;transform-origin:50% 50%}
+[data-fx="full"] .ob-arc{transform-origin:50% 50%}
+[data-fx="lite"] .ob-arc{transform-origin:50% 50%}
 
 .cb-act{display:grid;gap:9px;justify-items:start}
 .cb-kick{
@@ -3058,9 +3058,9 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .sec:not(.hero){contain:layout style}
 
 /* ---------- 2. layer promotion only where it earns its keep ---------- */
-.fl,.bit,.pl-outer,.pl-tech,.rm-spin,.ring-mods,.neuro{will-change:auto}
+.fl,.bit,.pl-outer,.pl-tech,.rm-spin,.ring-mods,.neuro{}
 [data-fx="full"] .pl-outer,
-[data-fx="full"] .ring-mods{will-change:transform}
+[data-fx="full"] .ring-mods{}
 
 /* ---------- 3. HERO CORRECTIONS ---------- */
 
@@ -3208,7 +3208,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .p-sweeper{
   position:absolute;inset:0;width:100%;height:100%;
   pointer-events:none;z-index:4;overflow:visible;
-  animation:spin 7s linear infinite;
+  
 }
 .ps-arc{
   fill:none;stroke:url(#sweepGrad);stroke-width:5;stroke-linecap:round;
@@ -3217,8 +3217,8 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 
 /* the icon ring turns again on lite: with the box-shadows removed it
    is now just a transform on one carrier */
-[data-fx="lite"] .ring-mods{animation:spin 150s linear infinite!important}
-[data-fx="lite"] .rm-spin{animation:spin 150s linear infinite reverse!important}
+[data-fx="lite"] .ring-mods{}
+[data-fx="lite"] .rm-spin{}
 [data-fx="lite"] .p-sweeper{animation-duration:16s}
 [data-fx="none"] .p-sweeper{display:none}
 
@@ -3478,8 +3478,8 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 }
 
 /* the orb sweep, gated like everything else */
-[data-fx="full"] .cb-orb .ob-arc{animation:spin 6s linear infinite;transform-origin:50% 50%}
-[data-fx="lite"] .cb-orb .ob-arc{animation:spin 18s linear infinite;transform-origin:50% 50%}
+[data-fx="full"] .cb-orb .ob-arc{transform-origin:50% 50%}
+[data-fx="lite"] .cb-orb .ob-arc{transform-origin:50% 50%}
 [data-fx="none"] .cb-orb .ob-arc{animation:none}
 
 /* The rebuilt bar is a little taller than the one it replaced; give the
@@ -3546,7 +3546,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   width:700px;height:700px;margin:-350px 0 0 -350px;
   background:radial-gradient(circle,
     rgba(0,150,255,.16) 0%,rgba(0,130,255,.06) 40%,transparent 68%);
-  animation:glowBreath 11s ease-in-out infinite;
+  
 }
 @keyframes glowBreath{
   0%,100%{ opacity:.46 }
@@ -3559,7 +3559,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   background:linear-gradient(180deg,
     transparent,rgba(0,190,255,.07) 42%,rgba(130,238,255,.16) 50%,
     rgba(0,190,255,.07) 58%,transparent);
-  animation:beamFall 13s linear infinite;
+  
 }
 .hfx-beam-2{ display:none }
 @keyframes beamFall{
@@ -3573,7 +3573,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   content:"";position:absolute;top:0;bottom:0;width:44px;left:0;
   background:linear-gradient(90deg,transparent,rgba(150,242,255,.32),transparent);
   transform:translateX(-70px);
-  animation:chipShine 5.2s ease-in-out infinite;
+  
 }
 .plabel-b::after{ animation-delay:1.7s }
 .plabel-r::after{ animation-delay:3.4s }
@@ -3584,9 +3584,9 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 
 /* the drift. Each label carries its own centring transform, so the
    keyframes have to restate it rather than override it. */
-.plabel-t{ animation:labelDriftT 6.5s ease-in-out infinite }
-.plabel-b{ animation:labelDriftB 6.5s ease-in-out infinite .8s }
-.plabel-r{ animation:labelDriftR 7.4s ease-in-out infinite .4s }
+.plabel-t{ }
+.plabel-b{ }
+.plabel-r{ }
 @keyframes labelDriftT{
   0%,100%{ transform:translateX(-50%) translateY(0) }
   50%    { transform:translateX(-50%) translateY(-4px) }
@@ -3610,7 +3610,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   background:linear-gradient(180deg,
     transparent 0%,rgba(0,200,255,.055) 6%,rgba(120,235,255,.14) 9%,
     rgba(0,200,255,.055) 12%,transparent 18%);
-  animation:hudSweep 7s linear infinite;
+  
 }
 @keyframes hudSweep{
   from{ transform:translateY(-100%) }
@@ -3621,7 +3621,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .ct-console .hud-sweep::before{ animation-duration:10s }
 
 /* ---------- 5. system output ---------- */
-.scr-dots i{ animation:dotCycle 3s ease-in-out infinite }
+.scr-dots i{ }
 .scr-dots i:nth-child(2){ animation-delay:.35s }
 .scr-dots i:nth-child(3){ animation-delay:.7s }
 @keyframes dotCycle{
@@ -3629,10 +3629,10 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   20%        { opacity:1 }
 }
 
-.out li:nth-child(1) .out-ic{ animation:icoPing 6.4s ease-in-out infinite }
-.out li:nth-child(2) .out-ic{ animation:icoPing 6.4s ease-in-out infinite 1.6s }
-.out li:nth-child(3) .out-ic{ animation:icoPing 6.4s ease-in-out infinite 3.2s }
-.out li:nth-child(4) .out-ic{ animation:icoPing 6.4s ease-in-out infinite 4.8s }
+.out li:nth-child(1) .out-ic{ }
+.out li:nth-child(2) .out-ic{ }
+.out li:nth-child(3) .out-ic{ }
+.out li:nth-child(4) .out-ic{ }
 @keyframes icoPing{
   0%,80%,100%{ opacity:.8;  transform:scale(1) }
   87%        { opacity:1;   transform:scale(1.11) }
@@ -3645,25 +3645,25 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   background:linear-gradient(90deg,
     transparent 0%,rgba(0,200,255,.06) 4%,rgba(120,235,255,.13) 6%,
     rgba(0,200,255,.06) 8%,transparent 13%);
-  animation:barRun 11s linear infinite;
+  
 }
 @keyframes barRun{
   from{ transform:translateX(-100%) }
   to  { transform:translateX(100%) }
 }
-.cb-edge-t{ animation:edgeRun 6s ease-in-out infinite }
-.cb-edge-b{ animation:edgeRun 6s ease-in-out infinite 3s }
+.cb-edge-t{ }
+.cb-edge-b{ }
 @keyframes edgeRun{
   0%,100%{ transform:translateX(-13%);opacity:.45 }
   50%    { transform:translateX(13%); opacity:1 }
 }
-.cb-hatch{ animation:hatchFlick 4.4s steps(1,end) infinite }
+.cb-hatch{ }
 @keyframes hatchFlick{
   0%,84%,100%{ opacity:.78 }
   88%        { opacity:.2 }
   93%        { opacity:1 }
 }
-.cb-card-dots{ animation:dotsRun 3.6s linear infinite }
+.cb-card-dots{ }
 @keyframes dotsRun{ to{ background-position-x:9px } }
 
 /* the ribbon contents sit above the travelling light */
@@ -3685,7 +3685,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   0%,100%{ rx:27px }
   50%    { rx:1px }
 }
-.ob-mer{ animation:merSpin 6s ease-in-out infinite }
+.ob-mer{ }
 .ob-mer.m1{ animation-delay:-2s }
 .ob-mer.m2{ animation-delay:-4s }
 
@@ -3695,8 +3695,8 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   offset-path:path("M 9,60 A 51,17 0 1,1 111,60 A 51,17 0 1,1 9,60");
   offset-rotate:0deg;
 }
-.ob-planet.o1{ animation:orbitRun 9s linear infinite }
-.ob-planet.o2{ animation:orbitRun 14s linear infinite reverse }
+.ob-planet.o1{ }
+.ob-planet.o2{ }
 @keyframes orbitRun{
   from{ offset-distance:0% }
   to  { offset-distance:100% }
@@ -3706,7 +3706,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 @supports not (offset-path:path("M 0,0 L 1,1")){
   .ob-planet{ display:none }
 }
-.ob-core{ animation:coreGlow 3.4s ease-in-out infinite }
+.ob-core{ }
 @keyframes coreGlow{ 0%,100%{ opacity:.75 } 50%{ opacity:1 } }
 
 /* ---------- 8. the transmit console ---------- */
@@ -3716,7 +3716,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   content:"";position:absolute;top:0;bottom:0;left:0;width:60px;
   background:linear-gradient(90deg,transparent,rgba(160,245,255,.28),transparent);
   transform:translateX(-90px);
-  animation:chipShine 4.6s ease-in-out infinite 1.2s;
+  
 }
 
 /* ============================================================
@@ -3799,9 +3799,9 @@ body::before{display:none}            /* the red margin rule was a paper artefac
    as nearest and moves most; the tonal layer carries the face and is
    deliberately the steadiest, because a face that swims reads as a
    glitch rather than as depth. */
-.holo-far { opacity:.85; animation:holoDriftFar  9s ease-in-out infinite }
-.holo-mid { opacity:.92; animation:holoDriftMid 11s ease-in-out infinite }
-.holo-edge{ opacity:1;   animation:holoDriftEdge 7s ease-in-out infinite }
+.holo-far { opacity:.85; }
+.holo-mid { opacity:.92; }
+.holo-edge{ opacity:1;   }
 
 @keyframes holoDriftFar{
   0%,100%{ transform:translate3d(-3px,2px,0) }
@@ -3824,7 +3824,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   position:absolute;inset:0;pointer-events:none;
   background:repeating-linear-gradient(180deg,
     rgba(3,12,24,.42) 0 1px, transparent 1px 3px);
-  animation:holoScan 3.2s linear infinite;
+  
 }
 @keyframes holoScan{
   from{ transform:translateY(0) }
@@ -3882,7 +3882,7 @@ body::before{display:none}            /* the red margin rule was a paper artefac
   border:1px solid rgba(77,220,255,.5);
   border-radius:50%;
   opacity:0;
-  animation:emPulse 5s ease-out infinite;
+  
 }
 .em-pulse.p1{ animation-delay:2.5s }
 @keyframes emPulse{
@@ -3987,3 +3987,24 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .rs-m{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:14px}
 .rs-m b{display:block;font-family:"Orbitron",sans-serif;font-size:1.35rem;font-weight:800;color:#00c8ff;margin-bottom:4px}
 @media (min-width:760px){.sk ul{grid-template-columns:1fr 1fr}.rs-m{grid-template-columns:repeat(3,1fr)}}
+
+/* ============================================================
+   SMOOTHNESS RULES (Dec 2026) - please keep
+   No endless animations: with 109 of them the page drew 14 frames a
+   second while nobody was touching it. Motion is a one-time entrance or
+   an answer to the visitor. No script-driven scrolling, no masks.
+   ============================================================ */
+.hero::before,.svc-sec::before,.wk-sec::before,.ab-sec::before,.ct-sec::before,.proc-sec::before{-webkit-mask-image:none;mask-image:none;opacity:.22}
+[id]{scroll-margin-top:70px}
+/* Content is always there: no fade-ins that show blank space while scrolling. */
+.js .reveal,.js .reveal.in{opacity:1;transform:none;transition:none}
+/* Near-invisible textures that cost real drawing time on every scroll. */
+.svc-sec::before,.wk-sec::before,.ab-sec::before,.ct-sec::before,.proc-sec::before,
+.card-screen::after,.proj-body::after,.ct-scanlines,.hud-sweep{display:none}
+/* Process cards: shown from the start instead of building on arrival. */
+.proc-steps .pstep-body{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)!important;opacity:1!important;animation:none!important}
+.proc-steps .pstep-pad{opacity:1!important;transform:translateX(-50%)!important;animation:none!important}
+.proc-steps .pstep > *{opacity:1!important;animation:none!important}
+.ph-cone{opacity:.3!important;animation:none!important}
+.ph-scan,.ph-grid{display:none}
+.js .proc-steps .pstep-body > *{opacity:1!important;animation:none!important}

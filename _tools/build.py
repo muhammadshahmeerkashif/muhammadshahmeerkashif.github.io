@@ -66,6 +66,6 @@ print('built',len(P)+1,'pages')
 
 # Home page stylesheet: comments and spare whitespace out, everything else untouched.
 import re
-c=''.join(open(os.path.join(R,'assets',f),encoding='utf-8').read() for f in ('js/lenis.css','css/style.css'))
+c=''.join(open(os.path.join(R,'assets',f),encoding='utf-8').read() for f in ('css/style.css',))
 c=re.sub(r'/\*.*?\*/','',c,flags=re.S); c=re.sub(r'\s+',' ',c); c=re.sub(r'\s*([{};,])\s*',r'\1',c).replace(';}','}')
 w('assets/css/style.min.css',c.strip())

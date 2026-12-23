@@ -177,12 +177,8 @@
 
     var mem    = navigator.deviceMemory || 4;
     var cores  = navigator.hardwareConcurrency || 4;
-    var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
-
     if (mem <= 2 || cores <= 2) return "none";
-    if (coarse) return "lite";
-    if (mem <= 4 || cores <= 4) return "lite";
-    return "full";
+    return "lite";   // one calm level for everyone; "full" only by ?fx=full
   }
 
   /* ============================================================
@@ -1424,38 +1420,18 @@
 
 
   /* ============================================================
-     6. SCROLL — one Lenis instance, one rAF loop.
+     6. SCROLL — native browser scrolling, no permanent loop.
         The 3D scene is rendered from inside this same loop so
         scroll position and scene state can never desync.
      ============================================================ */
   function initScroll() {
-    var lenis = null;
-    var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
-
-    /* No Lenis on touch devices. It does not smooth touch scrolling by
-       default (syncTouch is off, and enabling it is unstable on iOS < 16),
-       so on a phone it would add a permanent rAF loop and a set of scroll
-       listeners for no visible benefit — native touch scrolling is already
-       smooth. This is the single biggest thing keeping phones responsive. */
-    if (window.Lenis && !reduced && !coarse) {
-      lenis = new Lenis({
-        lerp: 0.09,
-        anchors: { offset: -70 },
-        stopInertiaOnNavigate: true,
-        autoToggle: true
-        // autoRaf omitted — we drive raf ourselves, so scroll and scene stay in sync.
-        // allowNestedScroll omitted on purpose: it walks the DOM tree on every
-        // scroll event. The only scrollable child here is the message textarea,
-        // which carries data-lenis-prevent instead — same result, no per-event cost.
-      });
-    }
-
+    /* The browser scrolls by itself, off the main thread. Nothing here
+       may take that over again: it is what keeps scrolling smooth. */
     var header = $(".hdr");
     var bar    = $(".prog-bar");
     var lastStuck = null;
 
     function onProgress(p, y) {
-      if (window.__setSceneScroll) window.__setSceneScroll(p);
       if (window.__navSync) window.__navSync();
       if (bar) bar.style.transform = "scaleX(" + p + ")";
       // Only touch the class list when the state actually flips; toggling
@@ -1467,15 +1443,7 @@
       }
     }
 
-    if (lenis) {
-      // One loop drives both, so they can never disagree about the time.
-      requestAnimationFrame(function loop(time) {
-        lenis.raf(time);
-        onProgress(lenis.progress || 0, lenis.scroll || 0);
-        if (window.__renderScene) window.__renderScene(time);
-        requestAnimationFrame(loop);
-      });
-    } else {
+    {
       /* Native scrolling. Update on the scroll event rather than every
          frame, so an idle page does no work at all. */
       var ticking = false;
@@ -1490,24 +1458,6 @@
       }, { passive: true });
       window.addEventListener("resize", update, { passive: true });
       update();
-
-      /* The 3D still needs a frame loop, but only once it actually exists,
-         and it stops for good when the scene shuts itself down. On the
-         "off" tier — no WebGL, weak GPU, reduced motion — no loop ever
-         starts, so the page costs nothing while sitting still. */
-      var waited = 0;
-      var wait = setInterval(function () {
-        if (window.__renderScene) {
-          clearInterval(wait);
-          requestAnimationFrame(function sceneLoop(time) {
-            if (!window.__renderScene) return;   // scene gave up; stop looping
-            window.__renderScene(time);
-            requestAnimationFrame(sceneLoop);
-          });
-        } else if ((waited += 250) > 8000) {
-          clearInterval(wait);                    // never going to start
-        }
-      }, 250);
     }
 
     // Anchor links: hand them to Lenis when it exists, otherwise
@@ -1519,13 +1469,11 @@
         var t = document.querySelector(id);
         if (!t) return;
         e.preventDefault();
-        if (lenis) lenis.scrollTo(t, { offset: -70 });
-        else t.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+        t.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
         closeNav();
       });
     });
 
-    return lenis;
   }
 
   /* ============================================================
@@ -1707,13 +1655,6 @@
       if (sec) navIO.observe(sec);
     });
 
-    /* Belt and braces. Between them, Lenis (which swallows the scroll
-       event) and IntersectionObserver (whose callbacks are tied to
-       paint) leave real gaps where the highlight would simply stop
-       tracking. A timer reading scrollY has no such dependency.
-       markActive does no layout reads and returns early when nothing
-       changed, so this is effectively free. */
-    setInterval(markActive, 200);
 
     var rz;
     window.addEventListener("resize", function () {
@@ -1977,13 +1918,9 @@
     buildModules();
     buildConsole();
     buildRingMods();
-    portalSweeper();
-    buildBits();
     buildHologram();
     buildProjector();
     buildMotion();
-    neuralNet();
-    initParallax();
     watchWires();
     requestAnimationFrame(drawRail);
     armHolograms();
@@ -1996,11 +1933,7 @@
     buildContact();      // tel / mail / whatsapp links
     buildTransmit();     // the transmit console UI
     buildFooterIcons();
-    initReveal();
     initScroll();
-    idleOffscreen();
-    // One frame late, so scene.js has settled on a tier before we read it.
-    requestAnimationFrame(initTilt);
     document.body.classList.add("ready");
   }
 
