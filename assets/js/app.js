@@ -918,6 +918,12 @@
         a.href = p.url; a.target = "_blank"; a.rel = "noopener";
         foot.appendChild(a);
       }
+      if (p.study) {
+        var cs = el("a", "proj-link proj-study", "Read case study");
+        cs.href = p.study;
+        cs.setAttribute("aria-label", "Read the " + p.title + " case study");
+        foot.appendChild(cs);
+      }
       body.appendChild(foot);
 
       /* The whole machine is clickable when the project is live, so a

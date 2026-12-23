@@ -3916,3 +3916,14 @@ body::before{display:none}            /* the red margin rule was a paper artefac
 .ftr.off-view *::after{
   animation-play-state:paused !important;
 }
+
+/* ---------- real screenshots + case study links on project cards ---------- */
+.wk-sec .proj-vis{aspect-ratio:16/9}
+.wk-sec .proj-vis img{object-position:top center}
+.wk-sec .proj-foot{gap:8px 20px;flex-wrap:wrap}
+.proj-foot .proj-study{pointer-events:auto;position:relative;z-index:6}
+.proj-study:focus-visible{outline:2px solid #00c8ff;outline-offset:3px}
+.wk-more{display:inline-block;margin-top:14px;color:#00c8ff;font-weight:600}
+.wk-sec .proj-body .proj-p{height:auto;flex:1 0 auto;overflow:visible;display:block;-webkit-line-clamp:none}
+.wk-sec .proj .chips{max-height:none;overflow:visible}
+.wk-sec .proj-foot{margin-top:0;padding-top:16px}

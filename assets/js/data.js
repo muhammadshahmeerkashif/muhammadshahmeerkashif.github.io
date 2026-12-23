@@ -133,7 +133,8 @@ window.SITE = {
       text:  "A full accounting platform for UK businesses, sold as a one-time licence instead of a monthly subscription. Invoicing, recurring billing, automatic payment chasing, reporting and a customer portal — plus an AI assistant that performs real accounting tasks from a plain-English sentence.",
       work:  ["Product Design", "Web App", "Stripe & SumUp", "AI Assistant", "Marketing Site"],
       url:   "https://paiddesk.co.uk/",
-      img:   "" },
+      img:   "assets/img/work/paiddesk-card.webp",
+      study: "case-studies.html#paiddesk" },
 
     { title: "AcuraGold",
       tag:   "Construction · Saudi Arabia",
@@ -141,7 +142,7 @@ window.SITE = {
       text:  "Brand site for a Madinah contractor delivering hotel renovations and MEP works for international operators across the Kingdom. Built to carry real weight — the audience is brand managers signing off work on properties that cannot close.",
       work:  ["Website", "Brand Presentation", "Case Studies"],
       url:   "https://acuragold.com/",
-      img:   "" },
+      img:   "assets/img/work/acuragold-card.webp" },
 
     { title: "Drape FX",
       tag:   "Events · UK",
@@ -149,7 +150,8 @@ window.SITE = {
       text:  "Site for a Midlands event draping company trading since 1994 — LED starcloth, pipe and base, serge, voile and staging. Structured so a bride and a corporate event buyer each find their own service fast, then land on one quote form.",
       work:  ["Website", "Service Structure", "Quote Funnel", "SEO"],
       url:   "https://drapefx.co.uk/",
-      img:   "" },
+      img:   "assets/img/work/drapefx-card.webp",
+      study: "case-studies.html#drape-fx" },
 
     { title: "BH Garage Door USA",
       tag:   "Service Business · USA",
@@ -157,7 +159,7 @@ window.SITE = {
       text:  "Lead generation site for a Miami garage door company running 24/7 emergency callouts. Every layout decision serves one goal: get someone with a broken door to call or book before they bounce to a competitor.",
       work:  ["Website", "Lead Capture", "Online Booking", "Local SEO"],
       url:   "https://bhgaragedoorusa.com/",
-      img:   "" },
+      img:   "assets/img/work/bh-card.webp" },
 
     { title: "Abdullah Dairy Farm",
       tag:   "Local Business",
@@ -165,7 +167,7 @@ window.SITE = {
       text:  "Daily milk delivery in Faisalabad — cow and buffalo milk, dahi, desi ghee and butter. Bilingual English and Urdu, built for customers ordering on a phone over a patchy connection, with calling and ordering never more than one tap away.",
       work:  ["Website", "Urdu / English", "Mobile-first", "Ordering"],
       url:   "https://abdullahdairyfarm.com/",
-      img:   "" },
+      img:   "assets/img/work/dairy-card.webp" },
 
     { title: "Life Care Physio & Rehabilitation",
       tag:   "Healthcare",
@@ -181,7 +183,8 @@ window.SITE = {
       text:  "A token and queue manager for a busy clinic front desk. Calls patients in order, prints 80mm thermal slips and keeps the waiting room calm without anyone shouting names.",
       work:  ["Desktop App", "Thermal Printing", "Offline-first"],
       url:   "",
-      img:   "" },
+      img:   "assets/img/work/queue-card.webp",
+      study: "case-studies.html#clinic-queue" },
 
     { title: "Life Care Payment System",
       tag:   "Custom Software",

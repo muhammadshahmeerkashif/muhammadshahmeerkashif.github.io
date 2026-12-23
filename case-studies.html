@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Case Studies — M. Shahmeer, Web Designer &amp; Developer</title>
+<meta name="description" content="Three design case studies by M. Shahmeer: a clinic queue and payment system, a UK accounting product and an event draping website.">
+<meta name="theme-color" content="#050a14">
+<link rel="canonical" href="https://muhammadshahmeerkashif.github.io/case-studies.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;background:#050a14;color:#cfe6f7;font:1.02rem/1.7 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:#4ddcff}a:focus-visible{outline:2px solid #00c8ff;outline-offset:3px}img{display:block;max-width:100%;height:auto}h1,h2,h3,h4,p,dl,dd,ul{margin:0}h1,h2{text-wrap:balance;color:#fff;letter-spacing:-.02em;line-height:1.12}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}.top{border-bottom:1px solid rgba(0,200,255,.2)}.top .w{display:flex;justify-content:space-between;gap:16px;padding:18px 0;align-items:center}.top a{text-decoration:none;font-weight:600}.top a:first-child{color:#fff}
+.intro{padding:clamp(48px,8vw,96px) 0 clamp(28px,4vw,48px)}.intro h1{font-size:clamp(2.1rem,5.5vw,3.7rem);max-width:17ch}.intro p{margin-top:18px;max-width:60ch;color:#9dbad0}.jump{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px}
+.cs{padding:clamp(44px,7vw,88px) 0;border-top:1px solid rgba(0,200,255,.2);scroll-margin-top:0}.cs-k{color:#7fa3c0;font-size:.92rem}.cs-k b{color:#00c8ff;margin-right:8px}.cs h2{font-size:clamp(1.7rem,4vw,2.7rem);margin-top:8px}.cs-lead{font-size:clamp(1.05rem,2vw,1.25rem);max-width:58ch;margin-top:14px;color:#b9d3e6}
+.cs-meta{display:flex;flex-wrap:wrap;gap:16px 48px;margin-top:24px}.cs-meta dt{color:#7fa3c0;font-size:.86rem}.cs-meta dd{color:#fff}
+.cs-shots{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:32px;align-items:end}.cs-shots img,.cs-extra img{border:1px solid rgba(0,200,255,.26);border-radius:10px;width:100%}.cs-shots .cs-mob{width:min(230px,62%);margin-inline:auto}.cs-note{margin-top:10px;font-size:.88rem;color:#7fa3c0}.cs-extra{margin-top:36px}
+.cs-row{display:grid;gap:12px;margin-top:40px}.cs-row h3{color:#00c8ff;font-size:1.1rem}.cs-row p,.cs-row li{max-width:64ch}.cs-row p+p{margin-top:12px}.cs-row ul{padding-left:1.15em}.cs-row li+li{margin-top:8px}.cs-dec{display:grid;gap:24px}.cs-dec h4{color:#fff;font-size:1.02rem;margin-bottom:4px}.cs-dec p{color:#a9c5da}.cs-live{margin-top:32px;font-weight:600}
+.end{border-top:1px solid rgba(0,200,255,.2);padding:clamp(44px,7vw,80px) 0}.end h2{font-size:clamp(1.6rem,3.6vw,2.3rem)}.end p{margin-top:12px}.end div{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px;font-weight:600}
+@media(min-width:760px){.cs-shots{grid-template-columns:minmax(0,1fr) 23%}.cs-shots .cs-mob{width:100%}.cs-row{grid-template-columns:200px minmax(0,1fr);gap:32px}.cs-dec{grid-template-columns:1fr 1fr;gap:28px 36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+</head>
+<body>
+<header class="top"><div class="w"><a href="index.html">M. Shahmeer</a><a href="index.html#work">All projects</a></div></header>
+<main class="w">
+<div class="intro"><h1>Three projects, and the thinking behind them</h1><p>What each client needed, what I was responsible for, the design decisions I made and what they ended up with.</p>
+<nav class="jump" aria-label="Case studies"><a href="#clinic-queue">Life Care Queue &amp; Payment System</a><a href="#paiddesk">PaidDesk</a><a href="#drape-fx">Drape FX</a></nav></div>
+
+<article class="cs" id="clinic-queue">
+  <header class="cs-hd"><p class="cs-k"><b>01</b> Custom software · Healthcare · Pakistan</p><h2>Life Care Queue &amp; Payment System</h2><p class="cs-lead">A live queue and payment screen for a busy physiotherapy clinic, shared by every computer and phone at the front desk.</p>
+  <dl class="cs-meta"><div><dt>My role</dt><dd>Interface design and full build</dd></div><div><dt>Built with</dt><dd>React, Tailwind, Node.js, Express, SQLite, Socket.IO</dd></div></dl></header>
+  <div class="cs-shots"><img class="cs-desk" src="assets/img/work/queue.webp" width="1440" height="900" alt="Clinic queue screen with patient rows coloured by payment status" loading="lazy" decoding="async"><img class="cs-mob" src="assets/img/work/queue_m.webp" width="390" height="844" alt="Life Care Queue &amp; Payment System on a phone" loading="lazy" decoding="async"></div>
+  <p class="cs-note">Screens show made-up demo patients, not real records.</p>
+  <section class="cs-row"><h3>The problem</h3><div><p>Two things kept going wrong at the front desk. Patients could leave without paying, and two members of staff could ask the same patient for money twice.</p><p>Both come from the same gap: nobody could see, at a glance, who had paid.</p></div></section>
+  <section class="cs-row"><h3>Design decisions</h3><div class="cs-dec"><div><h4>Colour carries the status</h4><p>Every patient is waiting, in treatment, payment pending or paid. Unpaid rows turn red and paid rows turn green, so the desk can be read without reading.</p></div><div><h4>The warning is money, not a count</h4><p>A banner states how many patients still owe and the exact total. It stays on screen until the balance is cleared.</p></div><div><h4>The button disappears</h4><p>Once one person takes a payment, Receive Payment vanishes on every other device. If two people press it together, only one payment is accepted.</p></div><div><h4>Built for the room it is used in</h4><p>It runs over the clinic Wi-Fi with no internet. On phones the table becomes large tap-friendly cards with navigation at the bottom.</p></div></div></section>
+  <div class="cs-extra"><img class="" src="assets/img/work/queue_dash.webp" width="1440" height="900" alt="Dashboard with collection by payment method and outstanding balances" loading="lazy" decoding="async"></div>
+  <section class="cs-row"><h3>The result</h3><ul><li>Staff on every device see the same queue update live, without refreshing.</li><li>The same bill cannot be collected twice.</li><li>Each day closes with one Excel or PDF sheet showing who came, what they paid, and who still owes.</li></ul></section>
+  
+</article>
+<article class="cs" id="paiddesk">
+  <header class="cs-hd"><p class="cs-k"><b>02</b> SaaS product · UK</p><h2>PaidDesk</h2><p class="cs-lead">Accounting software for UK businesses, sold as a one-time licence instead of another monthly subscription.</p>
+  <dl class="cs-meta"><div><dt>My role</dt><dd>Product design, web app and marketing site</dd></div><div><dt>Built with</dt><dd>Web app, Stripe and SumUp payments, AI assistant</dd></div></dl></header>
+  <div class="cs-shots"><img class="cs-desk" src="assets/img/work/paiddesk.webp" width="1440" height="900" alt="PaidDesk home page with the headline Stop Renting Your Accounting Software" loading="lazy" decoding="async"><img class="cs-mob" src="assets/img/work/paiddesk_m.webp" width="390" height="844" alt="PaidDesk on a phone" loading="lazy" decoding="async"></div>
+  
+  <section class="cs-row"><h3>The problem</h3><div><p>Small businesses are used to paying for accounting software every month. PaidDesk asks them to buy it once, so the site has to explain an unfamiliar offer before a visitor assumes it is the usual deal.</p><p>The product also has to feel manageable to people who are not accountants.</p></div></section>
+  <section class="cs-row"><h3>Design decisions</h3><div class="cs-dec"><div><h4>Lead with the difference</h4><p>The headline is about not renting your software. The £595 licence and the £99 yearly renewal sit directly beneath it, so the price is never a surprise.</p></div><div><h4>Plain English in place of menus</h4><p>The AI assistant takes a sentence such as “Who owes me money?” and answers with the clients, the amounts and a button to send reminders.</p></div><div><h4>Show the product working</h4><p>The page uses invoices, reminders and reports as its illustrations, so visitors see what they would be using.</p></div><div><h4>One path to getting paid</h4><p>Quotes become invoices, invoices carry a payment link, and reminders stop when the money arrives.</p></div></div></section>
+  
+  <section class="cs-row"><h3>The result</h3><ul><li>Live at paiddesk.co.uk with a public price and a direct way to buy.</li><li>Invoicing, recurring billing, payment chasing, reports and a customer portal in one product.</li><li>Businesses connect their own Stripe or SumUp account and are paid directly.</li></ul></section>
+  <p class="cs-live"><a href="https://paiddesk.co.uk/" target="_blank" rel="noopener">View PaidDesk live</a></p>
+</article>
+<article class="cs" id="drape-fx">
+  <header class="cs-hd"><p class="cs-k"><b>03</b> Events · UK</p><h2>Drape FX</h2><p class="cs-lead">A website for a Midlands event draping company that has been trading since 1994.</p>
+  <dl class="cs-meta"><div><dt>My role</dt><dd>Website design and build, service structure, SEO</dd></div><div><dt>Built with</dt><dd>Custom build, quote form, local SEO</dd></div></dl></header>
+  <div class="cs-shots"><img class="cs-desk" src="assets/img/work/drapefx.webp" width="1440" height="900" alt="Drape FX home page with the headline We don’t cover walls. We create atmosphere." loading="lazy" decoding="async"><img class="cs-mob" src="assets/img/work/drapefx_m.webp" width="390" height="844" alt="Drape FX on a phone" loading="lazy" decoding="async"></div>
+  
+  <section class="cs-row"><h3>The problem</h3><div><p>Drape FX sells to very different people. A couple planning a wedding and a production company hiring staging need different things and use different words for them.</p><p>With 18 specialist services, a single long list would make both of them work too hard.</p></div></section>
+  <section class="cs-row"><h3>Design decisions</h3><div class="cs-dec"><div><h4>A page for each need</h4><p>Services are split by what the visitor is looking for, from wedding venue draping to blackout and exhibition work, each with a one-line explanation in the menu.</p></div><div><h4>Hire and sales kept apart</h4><p>Buying starcloth is a different decision from hiring it, so sales has its own place in the navigation.</p></div><div><h4>Every route ends in the same place</h4><p>Whichever service someone reads, the next step is one quote form, with WhatsApp a tap away.</p></div><div><h4>Let the venues do the talking</h4><p>Large venue photography and a dark palette put the focus on lighting and fabric, which is what the client sells.</p></div></div></section>
+  <div class="cs-extra"><img class="" src="assets/img/work/drapefx_quote.webp" width="1440" height="900" alt="Drape FX contact page and quote form" loading="lazy" decoding="async"></div>
+  <section class="cs-row"><h3>The result</h3><ul><li>Live at drapefx.co.uk.</li><li>18 services organised so each type of buyer can find their own.</li><li>One clear route from any service page to a quote.</li></ul></section>
+  <p class="cs-live"><a href="https://drapefx.co.uk/" target="_blank" rel="noopener">View Drape FX live</a></p>
+</article>
+<section class="end"><h2>Have a project in mind?</h2><p>Tell me what the business does and what you need it to achieve.</p><div><a href="mailto:shahmeer1kashif@gmail.com">shahmeer1kashif@gmail.com</a><a href="https://wa.me/923214668439" target="_blank" rel="noopener">Message on WhatsApp</a></div></section>
+</main>
+</body>
+</html>
